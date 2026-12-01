@@ -14,7 +14,7 @@ struct OllamaChunk: Decodable {
 }
 
 final class OllamaService: LLMService {
-    private let model = "llama3.2"
+    private let model = "qwen3.5:4b"
     private let systemPrompt = "You are a helpful assistant. Keep answers short and simple."
 
     var unavailableReason: String? { nil }
