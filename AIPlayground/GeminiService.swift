@@ -10,6 +10,7 @@ enum LLMError: LocalizedError {
 }
 
 
+
 struct GeminiChunk: Decodable {
     struct Candidate: Decodable { let content: Content? }
     struct Content: Decodable { let parts: [Part]? }
